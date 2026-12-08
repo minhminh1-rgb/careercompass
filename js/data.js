@@ -23,19 +23,19 @@ window.CC = window.CC || {};
   // Subscription packages, taken from the brief's feature table.
   const TIERS = {
     silver: {
-      id: 'silver', name: 'Silver', price: 9.99, perks: '1 calendar · 2 weeks planned · limited auto-replan', calendars: 1, buffer: false, weeks: 2, skills: 1,
+      id: 'silver', name: 'Silver', price: 42, perks: '1 calendar · 2 weeks planned · limited auto-replan', calendars: 1, buffer: false, weeks: 2, skills: 1,
       replan: 'limited', motivation: 'basic', refined: false, detail: 1,
-      specialist: 'Pay per session', specialistPrice: 'Standard rate', recording: false,
+      specialist: 'Pay per session ($57.99 for 60 minutes)', specialistPrice: '$57.99 per session', recording: false,
     },
     gold: {
-      id: 'gold', name: 'Gold', price: 19.99, perks: '2 calendars + buffer · 8 weeks planned · auto-replan', calendars: 2, buffer: true, weeks: 8, skills: 3,
+      id: 'gold', name: 'Gold', price: 54, perks: '2 calendars + buffer · 8 weeks planned · auto-replan', calendars: 2, buffer: true, weeks: 8, skills: 3,
       replan: 'auto', motivation: 'insights', refined: true, detail: 2,
-      specialist: 'Discounted rate every session', specialistPrice: 'Discounted rate', recording: true,
+      specialist: 'Pay per session ($57.99 for 60 minutes)', specialistPrice: '$57.99 per session', recording: true,
     },
     platinum: {
-      id: 'platinum', name: 'Platinum', price: 34.99, perks: 'Multiple calendars · unlimited planning · continuous replanning + check-ins', calendars: 3, buffer: true, weeks: 520, skills: 99,
+      id: 'platinum', name: 'Platinum', price: 66, perks: 'Multiple calendars · unlimited planning · continuous replanning + check-ins', calendars: 3, buffer: true, weeks: 520, skills: 99,
       replan: 'continuous', motivation: 'full', refined: true, detail: 3,
-      specialist: '1 free priority session every 3 months', specialistPrice: 'Free (1 per 3 months)', recording: true,
+      specialist: '1 free priority session every 3 months', specialistPrice: 'Free (1 per 3 months), then $57.99', recording: true,
     },
   };
 

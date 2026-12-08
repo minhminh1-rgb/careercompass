@@ -1422,7 +1422,7 @@
             <li><span>Your package</span><span>${t.name}</span></li>
             <li><span>Price</span><span>${t.specialistPrice}</span></li>
             <li><span>AI notes / recording</span><span>${t.recording ? 'Included' : 'Not included'}</span></li>
-            <li><span>Length</span><span>30 minutes</span></li>
+            <li><span>Length</span><span>60 minutes</span></li>
           </ul>
           <div class="actions"><button class="btn" data-action="spStage" data-stage="brief" type="button">Request a session</button></div>
         </div>

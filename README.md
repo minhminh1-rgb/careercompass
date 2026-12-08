@@ -43,6 +43,6 @@ Progress is saved in your browser; **Reset demo** (top right) clears it.
 
 ## Notes
 - Job-posting percentages on Platinum skill cards and the "payoff insight" are **illustrative demo data**, labelled as such in the UI.
-- Package prices are assumed for the MVP: Silver $9.99, Gold $19.99, Platinum $34.99 per month. All courses are included in every package.
+- Package prices are assumed for the MVP: Silver $42, Gold $54, Platinum $66 per month. A specialist session costs $57.99 for 60 minutes. All courses are included in every package.
 - Calendar **export** is real (standard iCalendar file). Calendar **import** (reading busy times) is simulated with sample events; a live version would need Google and Microsoft sign-in (OAuth) and a hosted site.
 - Course videos, audio and live classes are placeholders; the lesson text, tasks, quizzes and flashcards are generated from sample topic data.
