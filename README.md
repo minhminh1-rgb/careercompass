@@ -38,11 +38,12 @@ Progress is saved in your browser; **Reset demo** (top right) clears it.
 | `js/calendar.js` | Real calendar export: `.ics` file + Google Calendar / Outlook one-click links (no API keys) |
 | `js/app.js` | State (localStorage), screens (setup phases + sidebar member area), interactions |
 | `js/landing.js` | Landing page only: starts Locomotive Scroll (smooth scroll, hero parallax, fade-up reveals). Skipped when the visitor prefers reduced motion |
+| `js/tier-art.js` | Landing page only: draws the animated pricing-card art (silver bar, gold bar, platinum ore) as inline SVG |
 | `vendor/locomotive-scroll/` | Locomotive Scroll 4.1.4 (MIT), copied from its GitHub repo so the demo still works offline |
 | `assets/hero.jpg`, `assets/hero-woman.png` | Hero photo for the tilted card on the landing page, in two layers: `hero.jpg` fills the card and the transparent cutout `hero-woman.png` sits on top, poking out past the top-left edge |
 
 ## Notes
 - Job-posting percentages on Platinum skill cards and the "payoff insight" are **illustrative demo data**, labelled as such in the UI.
-- Package prices are assumed for the MVP: Silver $42, Gold $54, Platinum $66 per month. A specialist session costs $57.99 for 60 minutes. All courses are included in every package.
+- Package prices are assumed for the MVP: Silver $42, Gold $54, Platinum $66 per month, or billed annually at $378 (25% off), $421 (35% off) and $515 (35% off) per year. A specialist session costs $57.99 for 60 minutes. All courses are included in every package.
 - Calendar **export** is real (standard iCalendar file). Calendar **import** (reading busy times) is simulated with sample events; a live version would need Google and Microsoft sign-in (OAuth) and a hosted site.
 - Course videos, audio and live classes are placeholders; the lesson text, tasks, quizzes and flashcards are generated from sample topic data.

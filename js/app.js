@@ -68,6 +68,7 @@
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const money = (n) => (n === 0 ? 'Free' : '$' + n);
   const monthly = (t) => '$' + t.price.toFixed(2) + '/month';
+  const annual = (t) => '$' + t.annual + '/year (' + t.annualOff + '% off)';
   const hrs = (n) => (Math.round(n * 10) / 10) + (n === 1 ? ' hr' : ' hrs');
   const skillById = (id) => D.SKILLS.find((s) => s.id === id);
   const industryLabel = (id) => (D.INDUSTRIES.find((i) => i.id === id) || {}).label || '—';
@@ -438,7 +439,8 @@
           <div class="options" role="group" aria-label="Subscription package">
             ${Object.values(D.TIERS).map((x) => `<button type="button" class="option ${x.id === t.id ? 'is-active' : ''}" aria-pressed="${x.id === t.id}" data-action="setTier" data-id="${x.id}">
               <span class="row" style="gap:8px"><strong>${x.name}</strong><span class="spacer"></span><strong>${monthly(x)}</strong></span>
-              <span>${esc(x.perks)}</span></button>`).join('')}
+              <span>${esc(x.perks)}</span>
+              <span class="muted small">or ${annual(x)}</span></button>`).join('')}
           </div>
           <p class="muted small" style="margin:10px 0 16px">${S.trial && S.trial.paid ? `Subscribed · ${monthly(t)}` : `Free for 7 days, then ${monthly(t)}`} · all courses included. Assumed MVP prices.</p>
           <div class="field"><label for="f-target">Target study hours per week</label>

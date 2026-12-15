@@ -314,6 +314,31 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
 .tier { display: flex; flex-direction: column; }
 .tier-name { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .tier .price { font-size: 1.6rem; font-weight: 800; margin: 6px 0 2px; }
+.tier .annual { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+.tier .annual + .btn { margin-top: auto; }
+.tier .annual { margin-bottom: 20px; }
+/* Pricing card artwork (drawn by js/tier-art.js): silver bar, gold bar, platinum ore */
+.tier-art { display: flex; justify-content: center; height: 96px; margin: -4px 0 10px; }
+.tier-art:empty { display: none; }
+.tier-art svg { width: 140px; height: 96px; overflow: visible; }
+.tier-art .ta-body { animation: ta-float 4.2s ease-in-out infinite; }
+.tier-art .ta-shadow { transform-box: fill-box; transform-origin: center; animation: ta-shadow 4.2s ease-in-out infinite; }
+.tier-art .ta-shine { transform: translateX(0) skewX(-20deg); animation: ta-shine 3.6s ease-in-out infinite; }
+.tier-art .ta-spark { transform-box: fill-box; transform-origin: center; animation: ta-spark 2.6s ease-in-out infinite; }
+.tier-art[data-art="gold"] .ta-body, .tier-art[data-art="gold"] .ta-shadow { animation-delay: -1.4s; }
+.tier-art[data-art="gold"] .ta-shine { animation-delay: -1.2s; }
+.tier-art[data-art="platinum"] .ta-body, .tier-art[data-art="platinum"] .ta-shadow { animation-delay: -2.8s; }
+.tier-art[data-art="platinum"] .ta-shine { animation-delay: -2.4s; }
+.tier:hover .ta-shine { animation-duration: 1.6s; }
+@keyframes ta-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
+@keyframes ta-shadow { 0%, 100% { transform: scaleX(1); opacity: .18; } 50% { transform: scaleX(.86); opacity: .1; } }
+@keyframes ta-shine { 0% { transform: translateX(0) skewX(-20deg); } 55%, 100% { transform: translateX(200px) skewX(-20deg); } }
+@keyframes ta-spark { 0%, 100% { transform: scale(.2) rotate(0deg); opacity: 0; } 50% { transform: scale(1) rotate(45deg); opacity: 1; } }
+
+.pricing-group { margin: 0 0 14px; }
+.pricing-group h3 { font-size: 1.3rem; }
+.pricing-group p { margin: 2px 0 0; }
+.tiers + .pricing-group { margin-top: 40px; }
 .tier ul { list-style: none; padding: 0; margin: 16px 0 20px; display: grid; gap: 12px; flex: 1; }
 .tier li { display: grid; gap: 2px; font-size: .9rem; }
 .tier li b { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: var(--muted); }
