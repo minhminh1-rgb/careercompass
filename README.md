@@ -38,7 +38,7 @@ Progress is saved in your browser; **Reset demo** (top right) clears it.
 | `js/calendar.js` | Real calendar export: `.ics` file + Google Calendar / Outlook one-click links (no API keys) |
 | `js/app.js` | State (localStorage), screens (setup phases + sidebar member area), interactions |
 | `js/landing.js` | Landing page only: starts Locomotive Scroll (smooth scroll, hero parallax, fade-up reveals). Skipped when the visitor prefers reduced motion |
-| `js/tier-art.js` | Landing page only: draws the animated pricing-card art (silver bar, gold bar, platinum ore) as inline SVG |
+| `js/tier-art.js` | Landing page only: draws animated pricing-card art (silver bar, gold bar, platinum ore) as inline SVG into any `<div class="tier-art" data-art="silver\|gold\|platinum">`. No card uses it right now: the annual cards now match the monthly layout |
 | `vendor/locomotive-scroll/` | Locomotive Scroll 4.1.4 (MIT), copied from its GitHub repo so the demo still works offline |
 | `assets/hero.jpg`, `assets/hero-woman.png` | Hero photo for the tilted card on the landing page, in two layers: `hero.jpg` fills the card and the transparent cutout `hero-woman.png` sits on top, poking out past the top-left edge |
 
