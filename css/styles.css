@@ -315,8 +315,8 @@ input[type="range"] { width: 100%; accent-color: var(--accent); }
 .tier-name { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
 .tier .price { font-size: 1.6rem; font-weight: 800; margin: 6px 0 2px; }
 .tier .annual { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
-.tier .annual + .btn { margin-top: auto; }
-.tier .annual { margin-bottom: 20px; }
+/* Annual cards follow the monthly layout: savings line sits under the price, then the feature list */
+.tier .annual + ul { margin-top: 14px; }
 /* Pricing card artwork (drawn by js/tier-art.js): silver bar, gold bar, platinum ore */
 .tier-art { display: flex; justify-content: center; height: 96px; margin: -4px 0 10px; }
 .tier-art:empty { display: none; }
